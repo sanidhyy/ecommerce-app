@@ -13,7 +13,7 @@
     "sanity"
   ],
   "dependencies": {
-    "@sanity/vision": "^6.23.0",
+    "@sanity/vision": "^7.1.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "sanity": "^6.13.2",
